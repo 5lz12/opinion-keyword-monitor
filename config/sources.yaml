@@ -1,0 +1,15 @@
+# 公开 RSS/Atom 来源。每个来源都在 2026-12-05 实测返回过 RSS/Atom。
+# max_items 为每次抓取每个来源最多取的条数。
+sources:
+  - name: "GitHub Blog AI & ML"
+    url: "https://github.blog/ai-and-ml/feed/"
+    max_items: 25
+  - name: "OpenAI News"
+    url: "https://openai.com/news/rss.xml"
+    max_items: 25
+  - name: "Google DeepMind"
+    url: "https://deepmind.google/blog/rss.xml"
+    max_items: 25
+  - name: "Ars Technica AI"
+    url: "https://arstechnica.com/ai/feed/"
+    max_items: 25

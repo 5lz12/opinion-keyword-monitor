@@ -1,0 +1,27 @@
+# 监测的关键词：term 为主词，aliases 为同义词/相关词。
+# weight 为命中权重，alert_threshold 为单日命中数达到即标为热点的阈值。
+keywords:
+  - term: "Claude Code"
+    weight: 3
+    alert_threshold: 3
+    aliases: ["Claude", "Anthropic"]
+  - term: "Grok"
+    weight: 3
+    alert_threshold: 3
+    aliases: ["xAI", "Grok 4"]
+  - term: "Gemini"
+    weight: 3
+    alert_threshold: 3
+    aliases: ["DeepMind", "Gemini 4"]
+  - term: "AI coding"
+    weight: 2
+    alert_threshold: 4
+    aliases: ["coding agent", "code review", "agentic coding"]
+  - term: "免费算力"
+    weight: 2
+    alert_threshold: 2
+    aliases: ["free tier", "free compute", "免费额度"]
+  - term: "开源模型"
+    weight: 2
+    alert_threshold: 3
+    aliases: ["open weights", "open-weight", "open source"]
