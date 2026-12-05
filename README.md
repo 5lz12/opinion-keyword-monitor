@@ -20,6 +20,7 @@ Built with Grok.
 git clone https://github.com/5lz12/opinion-keyword-monitor.git
 cd opinion-keyword-monitor
 pip install -r requirements.txt
+pip install -e . --no-deps
 python -m opinion_keyword_monitor --dry-run --date 2026-12-05
 ```
 
@@ -74,7 +75,7 @@ keywords:
 
 ## 每天自动跑
 
-`.github/workflows/daily.yml` 每天 01:30 UTC 跑一次：装依赖（含 pytest）→ 跑测试 → 生成当天报告 → 提交回 `docs/`。Grok 摘要只在仓库里配置了 `GROK_API_KEY` secret 时才启用，没配就按无 LLM 模式跑。生成的报告文件没有被 `.gitignore` 忽略，可以正常提交。
+`.github/workflows/daily.yml` 每天 01:30 UTC 跑一次：装依赖、安装本包（含 pytest）→ 跑测试 → 生成当天报告 → 提交回 `docs/`。Grok 摘要只在仓库里配置了 `GROK_API_KEY` secret 时才启用，没配就按无 LLM 模式跑。生成的报告文件没有被 `.gitignore` 忽略，可以正常提交。
 
 ## 隐私说明
 
